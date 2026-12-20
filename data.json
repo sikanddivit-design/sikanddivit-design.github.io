@@ -1,0 +1,52 @@
+{
+  "name": "Divit Sikand",
+  "tagline": "Grade 9 at White Oaks Secondary School · Co-Leader, WOSS Hack Club · Linux, legacy hardware & software",
+  "prompt": "[divit@arch-mbp ~]$",
+  "education": [
+    { "school": "White Oaks Secondary School", "detail": "Grade 9, Pre-IB / ALP", "current": true },
+    { "school": "Captain R. Wilson Public School", "detail": "Alumnus", "current": false }
+  ],
+  "languages": ["English", "Urdu (spoken)", "Hindi"],
+  "focus": [
+    { "title": "Arch Linux on a late-2011 MacBook Pro", "text": "Running and tuning Arch on hardware Apple stopped supporting years ago." },
+    { "title": "Harvard CS50P", "text": "Working through Harvard's Introduction to Programming with Python." },
+    { "title": "Co-leading WOSS Hack Club", "text": "Helping run the Hack Club at White Oaks Secondary School." },
+    { "title": "Systems engineering & cybersecurity", "text": "Learning how systems are built, how they break, and how to secure them." }
+  ],
+  "projects": [
+    {
+      "title": "Arch Linux on a Late-2011 MacBook Pro",
+      "text": "From-scratch install, NVRAM boot tweaks, Wi-Fi driver and bootloader fixes."
+    },
+    {
+      "title": "Custom Gaming Console / Batocera Deployment",
+      "text": "Raw disk-image setup, BIOS and emulator tuning for PS2-era games on legacy Intel hardware."
+    },
+    {
+      "title": "Portable Linux USB & SMB LAN File Transfer",
+      "text": "UEFI/GPT live USB environments and Windows/Linux local file transfers over SMB."
+    },
+    {
+      "title": "Custom \"Apple Intelligence\" iOS 26 Lookalike",
+      "text": "Swift UI app powered by Gemini 3.1-flash-lite, sideloaded via Xcode.",
+      "demo": { "label": "Watch demo", "src": "./Demo_AppleIntelligence.mp4" }
+    },
+    {
+      "title": "Roblox Physics & Launcher Game",
+      "text": "Luau slingshot mechanics, boosts and global leaderboards.",
+      "badge": "Coming Soon"
+    },
+    {
+      "title": "CS50P & Competitive Math / Programming",
+      "text": "Python coursework, COMC/CLMC prep and WMOJ."
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/sikanddivit-design" },
+    { "label": "Discord", "url": "https://discord.com/users/1550905391230222390" },
+    { "label": "Hack Club Slack", "url": "https://hackclub.enterprise.slack.com/team/U0BMKU9S23Z" },
+    { "label": "Email (home)", "url": "mailto:sikanddivit@gmail.com" },
+    { "label": "Email (school)", "url": "mailto:1sikanddiv@hdsb.ca" },
+    { "label": "Instagram", "url": "https://www.instagram.com/divit_sknd/" }
+  ]
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Divit Sikand</title>
+  <meta name="description" content="Personal site of Divit Sikand: Linux, legacy hardware and software projects.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#panel">Skip to content</a>
+  <main class="page">
+    <header class="intro">
+      <h1 id="name">Divit Sikand</h1>
+      <p id="tagline" class="tagline"></p>
+    </header>
+
+    <section class="switcher" aria-label="Explore">
+      <div class="term">
+        <span id="prompt" class="prompt" aria-hidden="true">[divit@arch-mbp ~]$</span>
+        <div class="tabs" role="tablist" aria-label="Sections">
+          <button role="tab" id="tab-focus" aria-controls="panel" aria-selected="true" data-tab="focus">focus</button>
+          <button role="tab" id="tab-about" aria-controls="panel" aria-selected="false" tabindex="-1" data-tab="about">about</button>
+          <button role="tab" id="tab-projects" aria-controls="panel" aria-selected="false" tabindex="-1" data-tab="projects">projects</button>
+        </div>
+      </div>
+      <div id="panel" class="panel" role="tabpanel" tabindex="0" aria-labelledby="tab-focus" aria-live="polite">
+        <noscript>This site needs JavaScript to load its content.</noscript>
+      </div>
+    </section>
+
+    <section class="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Find me</h2>
+      <ul id="links" class="links"></ul>
+    </section>
+
+    <footer class="foot"><p id="year"></p></footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
